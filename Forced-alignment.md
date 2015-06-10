@@ -1,9 +1,7 @@
-# Forced Alignment
-
-## FAVE-align
+# FAVE-align
 
 [Home page](http://fave.ling.upenn.edu/FAAValign.html)
 
-## Prosodylab aligner
+# Prosodylab aligner
 
 [Home page](http://prosodylab.org/tools/aligner/)
