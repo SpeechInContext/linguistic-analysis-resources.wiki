@@ -34,6 +34,16 @@
 
 [OpenSauce](https://github.com/voicesauce/opensauce)
 
+# Auditory representations
+
+Mel-frequency cepstrum coefficients (MFCC), Perceptual linear predictors (PLP), etc.
+
+## Software packages
+
+### Matlab
+
+[Rastamat](http://labrosa.ee.columbia.edu/matlab/rastamat/)
+
 # Acoustic similarity
 
 ## Graphical interfaces
