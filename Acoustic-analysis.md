@@ -1,13 +1,47 @@
+# General analysis
+
+## Graphical interfaces
+
+[Praat](http://praat.org/)
+
+## Software packages
+
+[A Cooperative Voice Analysis Repository for Speech Technologies](https://github.com/covarep/covarep)
+
+[VoiceBox](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html)
+
 # Pitch
 
-## VoiceSauce
+## Graphical interfaces
+
+### VoiceSauce
 
 [Main page](http://www.seas.ucla.edu/spapl/voicesauce/)
 
 [Tutorial](http://www.phonetics.ucla.edu/voiceproject/Publications/Shue-etal_2011_ICPhS_slides.pdf)
 
-## Reaper
+## Command line tools
+
+### Reaper
 
 [Google REAPER repository](https://github.com/google/REAPER)
 
 [Python wrapper for Reaper](https://github.com/SpeechInContext/pyReaper) - Work in progress
+
+## Software packages
+
+### Matlab
+
+[OpenSauce](https://github.com/voicesauce/opensauce)
+
+# Acoustic similarity
+
+## Graphical interfaces
+
+[Phonological CorpusTools](http://phonologicalcorpustools.github.io/CorpusTools/)
+
+## Software packages
+
+### Python
+
+[python-acoustic-similarity](https://github.com/mmcauliffe/python-acoustic-similarity)
