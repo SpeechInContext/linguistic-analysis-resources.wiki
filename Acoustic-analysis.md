@@ -2,13 +2,12 @@
 
 ## Graphical interfaces
 
-[Praat](http://praat.org/)
+* [Praat](http://praat.org/)
 
 ## Software packages
 
-[A Cooperative Voice Analysis Repository for Speech Technologies](https://github.com/covarep/covarep)
-
-[VoiceBox](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html)
+* [A Cooperative Voice Analysis Repository for Speech Technologies](https://github.com/covarep/covarep)
+* [VoiceBox](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html)
 
 # Pitch
 
@@ -24,15 +23,14 @@
 
 ### Reaper
 
-[Google REAPER repository](https://github.com/google/REAPER)
-
-[Python wrapper for Reaper](https://github.com/SpeechInContext/pyReaper) - Work in progress
+* [Google REAPER repository](https://github.com/google/REAPER)
+* [Python wrapper for Reaper](https://github.com/SpeechInContext/pyReaper) - Work in progress
 
 ## Software packages
 
 ### Matlab
 
-[OpenSauce](https://github.com/voicesauce/opensauce)
+* [OpenSauce](https://github.com/voicesauce/opensauce)
 
 # Auditory representations
 
@@ -48,10 +46,10 @@ Mel-frequency cepstrum coefficients (MFCC), Perceptual linear predictors (PLP), 
 
 ## Graphical interfaces
 
-[Phonological CorpusTools](http://phonologicalcorpustools.github.io/CorpusTools/)
+* [Phonological CorpusTools](http://phonologicalcorpustools.github.io/CorpusTools/)
 
 ## Software packages
 
 ### Python
 
-[python-acoustic-similarity](https://github.com/mmcauliffe/python-acoustic-similarity)
+* [python-acoustic-similarity](https://github.com/mmcauliffe/python-acoustic-similarity)
