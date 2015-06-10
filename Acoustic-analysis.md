@@ -9,6 +9,12 @@
 * [A Cooperative Voice Analysis Repository for Speech Technologies](https://github.com/covarep/covarep)
 * [VoiceBox](http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html)
 
+# Formants
+
+## Graphical interfaces
+
+* [FAVE-extract](http://fave.ling.upenn.edu/extractFormants.html)
+
 # Pitch
 
 ## Graphical interfaces
