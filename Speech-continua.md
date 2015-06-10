@@ -1,6 +1,4 @@
-# Morphing speech continua
-
-## STRAIGHT
+# STRAIGHT
 
 [Home page](http://www.wakayama-u.ac.jp/~kawahara/STRAIGHTadv/index_e.html)
 
