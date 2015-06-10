@@ -1,1 +1,0 @@
-[Cookbook for R (ggplot)](http://www.cookbook-r.com/Graphs/)
