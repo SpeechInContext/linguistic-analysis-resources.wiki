@@ -1,3 +1,5 @@
+[Will Styler's excellent tutorials](http://savethevowels.org/praat/)
+
 # Praat scripting
 
 [Main page](http://www.fon.hum.uva.nl/praat/manual/Scripting.html)
