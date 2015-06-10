@@ -1,1 +1,9 @@
-[UCLA Praat script repository](http://www.linguistics.ucla.edu/faciliti/facilities/acoustic/praat.html)
+# Praat scripting
+
+[Main page](http://www.fon.hum.uva.nl/praat/manual/Scripting.html)
+
+## Repositories of scripts
+
+[UCLA](http://www.linguistics.ucla.edu/faciliti/facilities/acoustic/praat.html)
+
+[Holger Mitterer's webpage](http://www.holgermitterer.eu/research.html)
