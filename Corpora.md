@@ -8,7 +8,7 @@
 
 # Speech corpora
 
-* [Buckeye corpus](http://buckeyecorpus.osu.edu/)
+* [Buckeye corpus](http://buckeyecorpus.osu.edu/) - English
 
 # Experimental corpora
 
