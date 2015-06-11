@@ -4,6 +4,8 @@
 
 * [Praat](http://praat.org/)
 * [EMU](http://emu.sourceforge.net/)
+* [Audacity](http://web.audacityteam.org/)
+* [WaveSurfer](http://www.speech.kth.se/wavesurfer/)
 
 ## Software packages
 
