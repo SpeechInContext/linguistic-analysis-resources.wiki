@@ -12,3 +12,9 @@
 
 * Baayen, R.H., Davidson, D.J., and Bates, D.M. (2008). [Mixed-effects modeling with crossed random effects for subjects and items](http://www.sciencedirect.com/science/article/pii/S0749596X07001398)
 * Barr, D.J., Levy, R., Scheepers, C., and Tily, H.J. (2013).  [Random effects structure for confirmatory hypothesis testing: Keep it maximal](http://www.sciencedirect.com/science/article/pii/S0749596X12001180)
+* Barr, D.J. [Coding categorical variables when analyzing factorial experiments with regression](http://talklab.psy.gla.ac.uk/tvw/catpred/)
+
+# Useful blogs
+
+* [HLP lab](https://hlplab.wordpress.com/)
+* [Dale Barr's blog](http://talklab.psy.gla.ac.uk/)
