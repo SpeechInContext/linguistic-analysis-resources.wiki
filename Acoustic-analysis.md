@@ -3,6 +3,7 @@
 ## Graphical interfaces
 
 * [Praat](http://praat.org/)
+* [EMU](http://emu.sourceforge.net/)
 
 ## Software packages
 
