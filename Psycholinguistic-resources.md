@@ -14,6 +14,7 @@
 
 # Running experiments
 
-* [E-Prime](http://www.pstnet.com/eprime.cfm)
-* [PsychoPy](http://www.psychopy.org/)
-* [OpenSesame](http://osdoc.cogsci.nl/)
+* [E-Prime](http://www.pstnet.com/eprime.cfm) - Windows only
+* [PsychoPy](http://www.psychopy.org/) - Python
+* [OpenSesame](http://osdoc.cogsci.nl/) - Python
+* [PsyScope](http://psy.ck.sissa.it/) - Mac only
