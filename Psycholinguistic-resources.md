@@ -11,3 +11,9 @@
 * [IPHOD](http://www.iphod.com/) - English
 * [SUBTLEX](http://crr.ugent.be/programs-data/subtitle-frequencies) - Dutch, English, Chinese, Spanish, German and Polish
 * [Lexique](http://www.lexique.org/docLexique.php) - French
+
+# Running experiments
+
+* [E-Prime](http://www.pstnet.com/eprime.cfm)
+* [PsychoPy](http://www.psychopy.org/)
+* [OpenSesame](http://osdoc.cogsci.nl/)
