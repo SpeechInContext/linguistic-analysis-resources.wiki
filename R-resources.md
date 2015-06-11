@@ -1,10 +1,16 @@
+# Best way to code in R
+
+* [RStudio](http://www.rstudio.com/)
+
 # Books involving R
 
 * Baayen (2008). [Analyzing Linguistic Data](http://www.cambridge.org/ca/academic/subjects/languages-linguistics/grammar-and-syntax/analyzing-linguistic-data-practical-introduction-statistics-using-r), [draft pdf](http://www.sfs.uni-tuebingen.de/~hbaayen/publications/baayenCUPstats.pdf)
 * Gries (2009). [Statistics for Linguistics with R](http://www.linguistics.ucsb.edu/faculty/stgries/research/sflwr/sflwr.html)
 * Gries (2009). [Quantitative corpus linguistics with R: a practical introduction](http://www.linguistics.ucsb.edu/faculty/stgries/research/qclwr/qclwr.html)
 
-R tutorials
+# R tutorials
+
+I'm on the lookout!
 
 
 # R packages
