@@ -13,6 +13,9 @@
 I'm on the lookout!
 
 
-# R packages
+# Key R packages
 
-* [languageR](http://cran.r-project.org/web/packages/languageR/index.html)
+* [lme4](http://cran.r-project.org/web/packages/lme4/lme4.pdf) - Mixed effects models
+* [plyr](http://cran.r-project.org/web/packages/plyr/index.html) - Data summarization
+* [stringr](http://cran.r-project.org/web/packages/stringr/index.html) - Better string processing
+* [languageR](http://cran.r-project.org/web/packages/languageR/index.html) 
